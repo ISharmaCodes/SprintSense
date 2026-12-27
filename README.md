@@ -21,16 +21,6 @@ SprintSense was developed collaboratively by a team of five members, with respon
 
 - **[Subarta Ghosh](https://github.com/subh-ghosh)** – Contributed to the Chat and Collaboration module, frontend integration, repository consolidation, documentation alignment, and final monorepo organization.
 
-### Module Ownership
-
-| Module | Contributor |
-|---|---|
-| Authentication and Backend Infrastructure | Sanket Dey |
-| Administration | Parth |
-| Task Management | Dishika Jain |
-| Project Management | Isha Sharma |
-| Chat and Collaboration | Subarta Ghosh |
-
 The repository represents the consolidated work of the team. Individual contributions reflect the respective development responsibilities within the project.
 
 ---
